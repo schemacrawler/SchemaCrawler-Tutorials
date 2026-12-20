@@ -1,4 +1,4 @@
-${catalog.crawlInfo}
+${crawl_info.header()}
 
 <#list catalog.schemas as schema>
 <#list catalog.getTables(schema) as table>- ${table}

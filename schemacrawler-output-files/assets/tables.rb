@@ -4,7 +4,7 @@ def schemacrawler
   Java::Schemacrawler
 end
 
-puts catalog.crawlInfo
+puts crawl_info.header()
 
 for table in catalog.tables
   puts ''
