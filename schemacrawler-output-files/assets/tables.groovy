@@ -1,4 +1,4 @@
-println catalog.crawlInfo
+println crawl_info.header()
 
 for (table in catalog.tables)
 {
